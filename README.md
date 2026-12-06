@@ -48,6 +48,14 @@ Codex、ZCode 和 DeepSeek Harness 都支持从技能目录读取 `SKILL.md`。�
 | `1` | 脚本无法执行请求，例如指定的显示器不存在。 |
 | `2` | 有窗口未能在目标显示器上完成最大化。 |
 
+## 在本机验证
+
+源码仓库附有桌面测试。在仓库目录中运行下面的命令，测试会创建自己的临时窗口，然后检查它们的屏幕位置和最大化状态。测试只会把临时窗口的进程编号传给整理脚本。
+
+```powershell
+.\tests\Test-WindowLayout.ps1
+```
+
 ## 许可证
 
 项目采用 MIT(麻省理工学院许可证, Massachusetts Institute of Technology License, 允许使用、修改和分发，分发时须保留版权及许可声明)。[许可全文](LICENSE)
